@@ -5,6 +5,7 @@
 <details>
 <summary>Project & contact links</summary>
 
+- [Portfolio](https://shrys.fyi/) · [Résumé](https://shrys.fyi/resume/)
 - [JanSamadhan — civic complaint platform](https://github.com/shryssssss-maker/ps-crmdev1) · [Live project](https://jansamadhan.perkkk.dev)
 - [NyayaAI — multi-agent legal assistance](https://github.com/shryssssss-maker/NyayAI)
 - [ARTERY — AI-assisted art marketplace](https://github.com/shryssssss-maker/ARTERY)
